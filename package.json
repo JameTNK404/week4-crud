@@ -1,0 +1,30 @@
+{
+  "name": "crud-appwrite",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node start-with-check.js",
+    "dev": "node test-server.js",
+    "prod": "node src/server.js",
+    "test-connection": "node test-appwrite.js",
+    "setup-interactive": "node test-appwrite.js --interactive",
+    "test": "npm run test-connection && echo '✅ All tests completed'"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "node-appwrite": "^13.0.0"
+  },
+  "description": "Full-stack CRUD application using Node.js, Express, and Appwrite database",
+  "main": "start-with-check.js",
+  "keywords": [
+    "crud",
+    "appwrite",
+    "express",
+    "nodejs",
+    "database"
+  ],
+  "author": "",
+  "license": "MIT"
+}
